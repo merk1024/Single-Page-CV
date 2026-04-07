@@ -1,16 +1,33 @@
-# CV Project
+# Personal CV Page
 
-This repository contains a personal CV web page in HTML.
+This repository contains a personal CV web page built with pure HTML.
 
-## Project structure
+## About the project
+
+The page includes:
+
+- personal and contact information;
+- career goal and motivation;
+- key skills;
+- education background;
+- project experience;
+- language proficiency.
+
+## Tech stack
+
+- HTML5
+
+## Repository structure
 
 - `preview.html` - main CV page
+- `README.md` - project description and usage instructions
 
-## How to open
+## How to run
 
-1. Open `preview.html` in any web browser.
+1. Clone this repository.
+2. Open `preview.html` in any browser.
 
-## Notes
+## Author
 
-- Language: Russian (`lang="ru"`)
-- Includes basic SEO meta tags and Open Graph fields
+- Erbol Abdusaitov
+- GitHub: https://github.com/merk1024
