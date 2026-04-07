@@ -13,6 +13,10 @@ The page includes:
 - project experience;
 - language proficiency.
 
+Project requirement reference:
+
+- https://roadmap.sh/projects/single-page-cv
+
 ## Tech stack
 
 - HTML5
